@@ -10,7 +10,7 @@
 * Enable integration with digital humanities and digital scholarship projects
 * Enable accessible versions for both platform and objects
 * Implement PCDM
-* Architect in an adaptable for other institutions to build on and use for their own repositories
+* Architect components in an adaptable for other institutions to build on and use for their own repositories
 
 ## Local Documentation
 
