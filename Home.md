@@ -1,5 +1,16 @@
 # Oregon Digital 2 Documentation
 
+## Goals
+* Provide a flexible and extensible digital asset management system for shared collections managed through cultural heritage organizations
+* Provide a dams to support research and educational missions of OSU and UO
+* Serve up digital objects format agnostic and served with user experience
+* Provide a digital preservation-ready system that can be extended with preservation features
+* Enable open linked data and open exposure of digital object metadata
+* Support to provide metadata to aggregators and search engines
+* Enable integration with digital humanities and digital scholarship projects
+* Enable accessible versions for both platform and objects
+* Adaptable for other institutions to build on and use for their own repositories
+
 ## Local Documentation
 
 1. [Glossary] (glossary)
