@@ -9,7 +9,8 @@
 * Support to provide metadata to aggregators and search engines
 * Enable integration with digital humanities and digital scholarship projects
 * Enable accessible versions for both platform and objects
-* Adaptable for other institutions to build on and use for their own repositories
+* Implement PCDM
+* Architect in an adaptable for other institutions to build on and use for their own repositories
 
 ## Local Documentation
 
