@@ -8,3 +8,5 @@
    * A collection of digital assets which are logically grouped.
    * May have been called: "Set"
    * NOT a 1-1 mapping to Physical Collections.
+4. Opaque Namespace
+   * May have been called: "Controlled Vocabulary Manager"
