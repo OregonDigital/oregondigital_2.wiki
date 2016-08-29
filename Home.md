@@ -12,6 +12,7 @@
 * Implement PCDM
 * Architect components in an adaptable manner for other institutions to build on and use for their own repositories
 
+![](https://drive.google.com/file/d/0BzIuoDXF7Eu9Zng5ck1SYTFTbFE/view?usp=sharing)
 ## Local Documentation
 
 1. [Glossary] (glossary)
