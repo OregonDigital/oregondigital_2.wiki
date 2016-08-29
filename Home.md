@@ -13,8 +13,7 @@
 * Architect components in an adaptable manner for other institutions to build on and use for their own repositories
 
 ## Team
-![Alt text](https://cdn.rawgit.com/OregonDigital/development-practices/master/images/OD_2016_Team_Graphic.svg)
-<img src="https://cdn.rawgit.com/OregonDigital/development-practices/master/images/OD_2016_Team_Graphic.svg">
+![Team Graphic](https://cdn.rawgit.com/OregonDigital/development-practices/master/images/OD_2016_Team_Graphic.svg)
 
 ## Local Documentation
 
