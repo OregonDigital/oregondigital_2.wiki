@@ -12,6 +12,9 @@
 * Implement PCDM
 * Architect components in an adaptable manner for other institutions to build on and use for their own repositories
 
+![Alt text](https://cdn.rawgit.com/OregonDigital/development-practices/master/images/OD_2016_Team_Graphic.svg)
+<img src="https://cdn.rawgit.com/OregonDigital/development-practices/master/images/OD_2016_Team_Graphic.svg">
+
 ## Local Documentation
 
 1. [Glossary] (glossary)
