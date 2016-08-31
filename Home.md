@@ -18,6 +18,9 @@
 ## Local Documentation
 
 1. [Glossary] (glossary)
+
 ## Code
 
 1. [Interfaces](interfaces)
+
+[Google Docs Copy](https://drive.google.com/folderview?id=0BzIuoDXF7Eu9V3JGTTg0aUtZSWM&usp=sharing)
